@@ -1,0 +1,5 @@
+php-version/config/config.php
+.env
+.DS_Store
+Thumbs.db
+node_modules/
